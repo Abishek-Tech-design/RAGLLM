@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Prevent Ant Design message bubbles from looking cramped on mobile */
+.ant-typography {
+  margin-bottom: 0;
+}
+
+/* AntD TextArea autosize can compute NaN if line-height is "normal" */
+.ant-input-textarea textarea {
+  line-height: 1.5;
+}
+
